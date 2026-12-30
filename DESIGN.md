@@ -19,6 +19,11 @@ typography:
     fontSize: "16px"
     fontWeight: 400
     lineHeight: 1.65
+  mono:
+    fontFamily: "Consolas, monospace"
+    fontSize: "11px"
+    fontWeight: 400
+    lineHeight: 1.4
 rounded:
   md: "12px"
   lg: "24px"
